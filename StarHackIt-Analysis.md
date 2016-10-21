@@ -1,10 +1,12 @@
 # Backend:
-* •	Database ORM/ORD: mongoose/sequelize/waterline/GraphQL/others
-* •	Database support: MongoDB/Redis/MySQL/Postgres/SQL Server/others
-* •	Template: EJS/Handlebars/Swig/Jade/others
-* •	Routing
-* •	Some using completely different server Framework (e.g. Koa/Hapi instead of Express)
+* Engine use Koa instead of Express. Koa is next generation web framework for NodeJs designed by the team behind Express, with async/await support and greatly increase error-handling. However the learning curve for Koa is high compare to Express.
 
+* Database ORM/ORD: Sequelize with support for MySQL, Postgres, SQL Server, and SQLite.
+* Do not use server side templating.
+* Routing use the Koa routing engine.
+* .
+
+https://github.com/FredericHeem/starhackit/blob/master/server/README.md
 
 Frontend:
 •	CSS framework: Bootstrap/Material UI/others
@@ -36,6 +38,9 @@ Development:
 
 
 Security:
+Fined-grained Authorization based on users, groups and resources.
+Json Web Token authentication.
+Social Authentication with Facebook, Google, etc .. Powered by passport
 •	User Authentication: local/social account/others
 •	User Authorization: group/multi level permission
 •	Align with OWASP best practice (https://www.owasp.org/index.php/Top_10_2013-Top_10). For example: all API endpoints should be secure and module should be kept up to date.
@@ -55,11 +60,14 @@ Other special feature, for example:
 •	Concatenation, minification, obfuscation, and compression
 •	DevOps
 •	Monitoring
-•	Logging
+
 •	Localization (L10n) and Internationalization (I18n)
 •	Fast page loading response
 -	….
 
+Redis session store
+A use case for using a RabbitMq
+•	Logging with timestamp and filename.
 
 Weakness:
 1.	….
