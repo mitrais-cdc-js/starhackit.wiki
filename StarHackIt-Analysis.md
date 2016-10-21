@@ -11,27 +11,28 @@
 * State container or management using famous Redux.
 * Use React Router.
 
+[Complete Frontend documentation](https://github.com/FredericHeem/starhackit/blob/master/client/README.md)
+
 ## Maintainability and extensibility:
-This is the important part that describe how easily we can do the following:
-•	Add/modify page
-•	Add/modify prop/state/store/reducer/dispatcher
-•	Add/modify menu
-•	Add/modify event (e.g. onClick)
-•	Add grid, pagination, and search
-•	Modify/replace common layout (e.g. header, footer, navigation menu)
+This is the important part that describe how easily we can do the changes and extend the framework.
 
-•	Add 3rd party package
-•	Add full CRUD
+**So far I only able to edit landing page, title, and some simple change on field.**
+**The difficult part is on want to create full CRUD since apparently the backend is very complex and difficult to understand.**
 
+## Development:
+* Pre installation and running framework for first time:
+-	Very complex since we need to start two server: backend and frontend
+-	Error ‘eslint src’ when starting backend server.
+* Initial Learning Curve. Initial learning curve is subjective, but refers to the complexity of setting up your initial project scaffolding.
+This framework is difficult to learn even for the simplest coding extensibility.
 
-Development:
-•	Pre installation and running framework for first time
-•	Initial Learning Curve. Initial learning curve is subjective, but refers to the complexity of setting up your initial project scaffolding.
-•	Ease of Development
-•	Multiple environment setup and config: development/test/UAT/production
-•	Modular file and folder structure (e.g. divide by Client & Server/ by modules / by functions)
-•	Popularity
-•	Google/Stack Overflow resources
+* Ease of Development
+Not yet explore this criteria due to initial learning curve.
+
+* File and folder structure is grouped by Client and Server. Then each folder are divided by by modules and functions.
+
+* Popularity and Google/Stack Overflow references
+This framework do not have google or Stack Overflow references.
 
 
 
