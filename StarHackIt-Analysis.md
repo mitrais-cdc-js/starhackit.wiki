@@ -21,8 +21,9 @@ This is the important part that describe how easily we can do the changes and ex
 
 ## Development:
 * Pre installation and running framework for first time:
--	Very complex since we need to start two server: backend and frontend
--	Error ‘eslint src’ when starting backend server.
+* * Very complex since we need to start two server: backend and frontend
+* * Error ‘eslint src’ when starting backend server.
+
 * Initial Learning Curve. Initial learning curve is subjective, but refers to the complexity of setting up your initial project scaffolding.
 This framework is difficult to learn even for the simplest coding extensibility.
 
@@ -34,9 +35,7 @@ Not yet explore this criteria due to initial learning curve.
 * Popularity and Google/Stack Overflow references
 This framework do not have google or Stack Overflow references.
 
-
-
-Security:
+## Security:
 Fined-grained Authorization based on users, groups and resources.
 Json Web Token authentication.
 Social Authentication with Facebook, Google, etc .. Powered by passport
@@ -45,14 +44,14 @@ Social Authentication with Facebook, Google, etc .. Powered by passport
 •	Align with OWASP best practice (https://www.owasp.org/index.php/Top_10_2013-Top_10). For example: all API endpoints should be secure and module should be kept up to date.
 
 
-QA:
+## QA:
 •	Unit test
 •	E2E test
 •	Code coverage
 •	Lint/check style
 
 
-Other special feature, for example:
+## Other special feature, for example:
 •	Supports Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
 •	Easily change frontend with other (e.g. AngularJs)
 •	Generator/scaffolding for creating module or API
@@ -67,7 +66,7 @@ Redis session store
 A use case for using a RabbitMq
 •	Logging with timestamp and filename.
 
-Weakness:
+## Weakness:
 1.	….
 2.	….
 
@@ -75,7 +74,7 @@ Weakness:
 •	Fast page loading response
 -	….
 
-Recommendation or purpose:
+## Recommendation or purpose:
 •	Real time chatting app
 •	Social media twitter or facebook style app
 •	Dashboard app
