@@ -21,8 +21,8 @@ This is the important part that describe how easily we can do the changes and ex
 
 ## Development:
 * Pre installation and running framework for first time:
-* * * Very complex since we need to start two server: backend and frontend
-* * * Error ‘eslint src’ when starting backend server.
+* * Very complex since we need to start two server: backend and frontend
+* * Error ‘eslint src’ when starting backend server.
 
 * Initial Learning Curve: This framework is difficult to learn even for the simplest CRUD code changes.
 
