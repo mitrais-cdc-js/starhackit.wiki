@@ -24,61 +24,56 @@ This is the important part that describe how easily we can do the changes and ex
 * * Very complex since we need to start two server: backend and frontend
 * * Error ‘eslint src’ when starting backend server.
 
-* Initial Learning Curve. Initial learning curve is subjective, but refers to the complexity of setting up your initial project scaffolding.
-This framework is difficult to learn even for the simplest coding extensibility.
+* Initial Learning Curve: This framework is difficult to learn even for the simplest CRUD code changes.
 
-* Ease of Development
-Not yet explore this criteria due to initial learning curve.
+* Ease of Development: Not yet explore this criteria due to initial learning curve.
 
 * File and folder structure is grouped by Client and Server. Then each folder are divided by by modules and functions.
 
-* Popularity and Google/Stack Overflow references
-This framework do not have google or Stack Overflow references.
+* Popularity and Google/Stack Overflow references: This framework do not have google or Stack Overflow references.
 
 ## Security:
-Fined-grained Authorization based on users, groups and resources.
-Json Web Token authentication.
-Social Authentication with Facebook, Google, etc .. Powered by passport
-•	User Authentication: local/social account/others
-•	User Authorization: group/multi level permission
-•	Align with OWASP best practice (https://www.owasp.org/index.php/Top_10_2013-Top_10). For example: all API endpoints should be secure and module should be kept up to date.
+* Fined-grained Authorization based on users, groups and resources.
+* Json Web Token authentication.
+* Social Authentication with Facebook, Google, etc .. Powered by passport
+
+* User Authentication: local/social account/others
+* User Authorization: group/multi level permission
+
 
 
 ## QA:
-•	Unit test
-•	E2E test
-•	Code coverage
-•	Lint/check style
+* Unit test: has extensive support for both backend and frontend unit test
+* E2E test: use Nightwatch
+* Code coverage: CodeClimate: Automated code review Code Climate Test Coverage
+Coveralls: Coverage Status
+* Lint/check style: Eslint: The pluggable linting utility for JavaScript and JSX.
 
 
 ## Other special feature, for example:
-•	Supports Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
-•	Easily change frontend with other (e.g. AngularJs)
-•	Generator/scaffolding for creating module or API
-•	Concatenation, minification, obfuscation, and compression
-•	DevOps
-•	Monitoring
+* Supports Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
+* Concatenation, minification, obfuscation, and compression
+* DevOps: Travis, DevLab, Trevor, Ansible, Docker
+* Monitoring
 
+* Use GraphQL
 
-
-•	Localization (L10n) and Internationalization (I18n) using i18next
+* Localization (L10n) and Internationalization (I18n) using i18next
 Redis session store
 A use case for using a RabbitMq
-•	Logging with timestamp and filename.
+* Logging with timestamp and filename.
 
 ## Weakness:
-1.	….
-2.	….
+* 
+* No generator/scaffolding for creating module or API
+* Slow page loading response
 
-
-•	Fast page loading response
--	….
 
 ## Recommendation or purpose:
-•	Real time chatting app
+* Real time chatting app
 •	Social media twitter or facebook style app
 •	Dashboard app
 •	Marketplace app
 •	Only simple todo/kanban because the functionality are very limited
-•	…
+
 
