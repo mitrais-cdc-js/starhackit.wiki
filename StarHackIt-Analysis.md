@@ -20,9 +20,7 @@ This is the important part that describe how easily we can do the changes and ex
 **The difficult part is creating full CRUD since apparently the backend is very complex and difficult to understand.**
 
 ## Development:
-* Pre installation and running framework for first time:
-* * Very complex since we need to start two server: backend and frontend
-* * Error ‘eslint src’ when starting backend server.
+* Pre installation and running framework for first time: Very complex since we need to start two servers (backend and frontend) and have error ‘eslint src’ when starting backend server.
 
 * Initial Learning Curve: This framework is difficult to learn even for the simplest CRUD code changes.
 
