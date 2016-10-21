@@ -17,7 +17,7 @@
 This is the important part that describe how easily we can do the changes and extend the framework.
 
 **So far I only able to edit landing page, title, and some simple change on field.**
-**The difficult part is on want to create full CRUD since apparently the backend is very complex and difficult to understand.**
+**The difficult part is creating full CRUD since apparently the backend is very complex and difficult to understand.**
 
 ## Development:
 * Pre installation and running framework for first time:
@@ -56,11 +56,11 @@ This is the important part that describe how easily we can do the changes and ex
 ## Weakness:
 * Seems do not have example for Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
 * No generator/scaffolding for creating module or API
-*** Slow page loading response**
+* **Slow page loading response**
 
 
 ## Recommendation or purpose:
-Still do not explore yet. But seems can be use for complex production web app like:
+**Still do not explore yet.** But seems can be use for complex production web app like:
 * Social media twitter or facebook style app
 * Dashboard app
 * Marketplace app
