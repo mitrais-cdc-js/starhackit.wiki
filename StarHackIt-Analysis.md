@@ -34,46 +34,36 @@ This is the important part that describe how easily we can do the changes and ex
 
 ## Security:
 * Fined-grained Authorization based on users, groups and resources.
-* Json Web Token authentication.
+* Local Authentication using Json Web Token.
 * Social Authentication with Facebook, Google, etc .. Powered by passport
-
-* User Authentication: local/social account/others
-* User Authorization: group/multi level permission
-
-
 
 ## QA:
 * Unit test: has extensive support for both backend and frontend unit test
-* E2E test: use Nightwatch
-* Code coverage: CodeClimate: Automated code review Code Climate Test Coverage
-Coveralls: Coverage Status
-* Lint/check style: Eslint: The pluggable linting utility for JavaScript and JSX.
-
+* E2E test: support with Nightwatch
+* Code coverage: has extensive analysis using CodeClimate and Coveralls.
+* Lint/check style: using Eslint
 
 ## Other special feature, for example:
-* Supports Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
-* Concatenation, minification, obfuscation, and compression
-* DevOps: Travis, DevLab, Trevor, Ansible, Docker
-* Monitoring
-
 * Use GraphQL
-
+* Support concatenation, minification, obfuscation, and compression
+* DevOps: This framework has awesome support for Travis, DevLab, Trevor, Ansible, and Docker
+* Monitoring using PM2
 * Localization (L10n) and Internationalization (I18n) using i18next
-Redis session store
-A use case for using a RabbitMq
-* Logging with timestamp and filename.
+* Redis session store
+* A use case for using a RabbitMq
+* Comprehensive logging with timestamp and filename.
 
 ## Weakness:
-* 
+* Seems do not have example for Isomorphic/Universal JavaScript. Isomorphic JavaScript is the new term ascribed to websites that can be rendering server side OR client side.  This is useful when the complexity of the User Experience increases.
 * No generator/scaffolding for creating module or API
-* Slow page loading response
+*** Slow page loading response**
 
 
 ## Recommendation or purpose:
-* Real time chatting app
-•	Social media twitter or facebook style app
-•	Dashboard app
-•	Marketplace app
-•	Only simple todo/kanban because the functionality are very limited
+Still do not explore yet. But seems can be use for complex production web app like:
+* Social media twitter or facebook style app
+* Dashboard app
+* Marketplace app
+
 
 
