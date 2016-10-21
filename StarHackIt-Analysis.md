@@ -1,20 +1,18 @@
-# Backend:
+## Backend:
 * Engine use Koa instead of Express. Koa is next generation web framework for NodeJs designed by the team behind Express, with async/await support and greatly increase error-handling. However the learning curve for Koa is high compare to Express.
-
 * Database ORM/ORD: Sequelize with support for MySQL, Postgres, SQL Server, and SQLite.
 * Do not use server side templating.
 * Routing use the Koa routing engine.
-* .
 
-https://github.com/FredericHeem/starhackit/blob/master/server/README.md
+[Complete Backend documentation](https://github.com/FredericHeem/starhackit/blob/master/server/README.md)
 
-Frontend:
-•	CSS framework: Bootstrap/Material UI/others
-•	CSS pre-processor: Plain CSS/SASS/Less/Stylus
-•	State container or management: Flux/Redux/Reflux/Alt/Relay
-•	React Router
+## Frontend:
+* UI use Material UI instead of Bootstrap and use just plain CSS (without CSS preprocessor SASS/Less/Stylus).
+* State container or management using famous Redux.
+* Use React Router.
 
-Maintainability and extensibility: This is the important part that describe how easily we can do the following:
+## Maintainability and extensibility:
+This is the important part that describe how easily we can do the following:
 •	Add/modify page
 •	Add/modify prop/state/store/reducer/dispatcher
 •	Add/modify menu
@@ -61,10 +59,9 @@ Other special feature, for example:
 •	DevOps
 •	Monitoring
 
-•	Localization (L10n) and Internationalization (I18n)
-•	Fast page loading response
--	….
 
+
+•	Localization (L10n) and Internationalization (I18n) using i18next
 Redis session store
 A use case for using a RabbitMq
 •	Logging with timestamp and filename.
@@ -72,6 +69,10 @@ A use case for using a RabbitMq
 Weakness:
 1.	….
 2.	….
+
+
+•	Fast page loading response
+-	….
 
 Recommendation or purpose:
 •	Real time chatting app
