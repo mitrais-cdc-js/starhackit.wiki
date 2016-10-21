@@ -1,9 +1,9 @@
-Backend:
-•	Database ORM/ORD: mongoose/sequelize/waterline/GraphQL/others
-•	Database support: MongoDB/Redis/MySQL/Postgres/SQL Server/others
-•	Template: EJS/Handlebars/Swig/Jade/others
-•	Routing
-•	Some using completely different server Framework (e.g. Koa/Hapi instead of Express)
+# Backend:
+* •	Database ORM/ORD: mongoose/sequelize/waterline/GraphQL/others
+* •	Database support: MongoDB/Redis/MySQL/Postgres/SQL Server/others
+* •	Template: EJS/Handlebars/Swig/Jade/others
+* •	Routing
+* •	Some using completely different server Framework (e.g. Koa/Hapi instead of Express)
 
 
 Frontend:
